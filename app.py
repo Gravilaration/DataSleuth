@@ -62,7 +62,7 @@ if uploaded is not None:
 
 if "dataset" not in st.session_state:
     st.info("Upload a CSV, Excel or Parquet dataset from the sidebar to begin.")
-    st.subheader("What DataSleuth investigates")
+    st.subheader("What DataVista investigates")
     c1, c2, c3 = st.columns(3)
     c1.markdown("### 🧾 Dataset quality\nMissing values, duplicates, schema and distributions.")
     c2.markdown("### 🕵️ Anomalies\nPotentially unusual observations and outliers.")
