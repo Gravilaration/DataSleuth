@@ -24,22 +24,9 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-If PowerShell blocks activation:
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m streamlit run app.py
-```
-
 ## Notes
 - The quality score is a transparent prototype heuristic, not a recognized certification.
 - Anomaly flags are not proof of data errors.
 - Leakage checks are heuristic warnings, not definitive detection.
 - ML scores are baseline estimates and require validation and domain review.
 - Do not upload sensitive or confidential datasets to a public deployment.
-
-## Suggested next steps
-1. Add a reproducible test suite.
-2. Add dataset size and memory guards.
-3. Improve target-type inference and validation.
-4. Add experiment persistence and a richer report.
-5. Deploy only after privacy and file-handling review.
