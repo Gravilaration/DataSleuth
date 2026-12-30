@@ -24,7 +24,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.sidebar.title("🔎 DataSleuth")
+st.sidebar.title("🔎 DataVista")
 st.sidebar.caption("Dataset Investigation & ML Experimentation")
 page = st.sidebar.radio("Navigate", [
     "Overview", "Dataset Intelligence", "Anomaly Investigator",
